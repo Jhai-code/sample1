@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import "./App.css";
 import Sidebar from "./components/Sidebar";
 import RiskCard from "./components/Riskcard";
@@ -25,6 +26,7 @@ function App() {
         />
         <AlertBox riskScore={riskScore} priority={priority} />
       </div>
+      <SpeedInsights />
     </div>
   );
 }
